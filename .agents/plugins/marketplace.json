@@ -1,0 +1,20 @@
+{
+  "name": "obsidian-codex",
+  "interface": {
+    "displayName": "Obsidian Codex"
+  },
+  "plugins": [
+    {
+      "name": "obsidian-vault-rules",
+      "source": {
+        "source": "local",
+        "path": "./plugins/obsidian-vault-rules"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

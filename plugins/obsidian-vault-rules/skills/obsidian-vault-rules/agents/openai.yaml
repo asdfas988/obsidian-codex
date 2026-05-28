@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Vault Rules"
+  short_description: "Apply the user's Obsidian vault and wiki rules."
+  default_prompt: "Use the Obsidian vault rules for this task."

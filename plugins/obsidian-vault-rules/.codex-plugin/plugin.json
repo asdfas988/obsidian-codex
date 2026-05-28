@@ -1,0 +1,29 @@
+{
+  "name": "obsidian-vault-rules",
+  "version": "0.1.0",
+  "description": "Codex plugin for applying the user's Obsidian vault operating manual and wiki schema.",
+  "author": {
+    "name": "asdfas988"
+  },
+  "homepage": "https://github.com/asdfas988/obsidian-codex",
+  "repository": "https://github.com/asdfas988/obsidian-codex",
+  "keywords": [
+    "obsidian",
+    "vault",
+    "codex",
+    "wiki",
+    "markdown"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Obsidian Vault Rules",
+    "shortDescription": "Apply the user's Obsidian vault and wiki rules.",
+    "longDescription": "Adds a Codex skill that knows the user's Obsidian vault structure, frontmatter requirements, wiki schema, terminology rules, and index update workflow.",
+    "developerName": "Codex",
+    "category": "Productivity",
+    "capabilities": [
+      "skills"
+    ],
+    "defaultPrompt": "Use the Obsidian vault rules for this task."
+  }
+}
